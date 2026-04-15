@@ -60,4 +60,4 @@ dipole.dipole_params["A"] = dict(mu=(0.0, 0.0, 1.0), ignore_rotations=True)
 
 ## Simulation
 
-![Active paramagnetic particle simulation](simulation.gif)
+![Active paramagnetic particle simulation](output.gif)
