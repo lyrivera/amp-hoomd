@@ -57,3 +57,7 @@ dipole.dipole_params["A"] = dict(mu=(0.0, 0.0, 1.0), ignore_rotations=True)
 * Adds `ignore_rotations=True` to control rotational coupling
 * Separates interaction parameters (`params`) from dipole configuration (`dipole_params`)
 * Enables decoupling of rotational degrees of freedom from dipole orientation
+
+## Simulation
+
+![Active paramagnetic particle simulation](simulation.gif)
